@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GPS Options"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_gps_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_no_gps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 - No GPS Access (App cannot see where you are)" />
+
+        <RadioButton
+            android:id="@+id/rb_user_knows_best"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 - User Knows Best (GPS will not turn on, or off)" />
+
+        <RadioButton
+            android:id="@+id/rb_privacy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2 - Privacy (GPS will turn on automatically, and turn off)" />
+
+        <RadioButton
+            android:id="@+id/rb_big_brother"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3 - I like Big Brother (GPS will turn on, and remain on)" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_save_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
